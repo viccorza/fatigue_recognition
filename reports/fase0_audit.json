@@ -1,0 +1,103 @@
+{
+  "integridad": {
+    "filas_csv": 1001,
+    "imagenes_en_disco": 1001,
+    "faltantes_en_disco": [],
+    "extra_en_disco_no_en_csv": []
+  },
+  "balance": {
+    "por_clase": {
+      "confusion": 197,
+      "distraction": 204,
+      "fatigue": 192,
+      "joy": 203,
+      "neutral": 205
+    },
+    "por_origen": {
+      "real_CAS_normalized": 395,
+      "synthetic_CAS_anonymized": 606
+    },
+    "clase_x_origen": {
+      "confusion": {
+        "real_CAS_normalized": 77,
+        "synthetic_CAS_anonymized": 120
+      },
+      "distraction": {
+        "real_CAS_normalized": 81,
+        "synthetic_CAS_anonymized": 123
+      },
+      "fatigue": {
+        "real_CAS_normalized": 72,
+        "synthetic_CAS_anonymized": 120
+      },
+      "joy": {
+        "real_CAS_normalized": 81,
+        "synthetic_CAS_anonymized": 122
+      },
+      "neutral": {
+        "real_CAS_normalized": 84,
+        "synthetic_CAS_anonymized": 121
+      }
+    },
+    "num_sujetos": 46,
+    "sujetos_por_origen": {
+      "real_CAS_normalized": 6,
+      "synthetic_CAS_anonymized": 40
+    }
+  },
+  "sujetos_sin_target": {
+    "clase": "fatigue",
+    "sujetos": []
+  },
+  "duplicados_exactos": {
+    "num_grupos": 1,
+    "grupos": {
+      "298bf9cacade2b0c4f51399c41bac459": [
+        "confusion\\person210_confusion_044.jpg",
+        "confusion\\person210_confusion_047.jpg"
+      ]
+    }
+  },
+  "dimensiones": {
+    "(1920, 1080)": 295,
+    "(1620, 1080)": 32,
+    "(1280, 720)": 68,
+    "(1024, 1024)": 606
+  },
+  "splits": [
+    {
+      "split": "train",
+      "sujetos": 32,
+      "sujetos_real": 4,
+      "sujetos_synthetic": 28,
+      "imagenes": 750,
+      "fatigue_pos": 147,
+      "no_fatigue_neg": 603,
+      "fatigue_pos_real": 63
+    },
+    {
+      "split": "val",
+      "sujetos": 7,
+      "sujetos_real": 1,
+      "sujetos_synthetic": 6,
+      "imagenes": 129,
+      "fatigue_pos": 26,
+      "no_fatigue_neg": 103,
+      "fatigue_pos_real": 8
+    },
+    {
+      "split": "test",
+      "sujetos": 7,
+      "sujetos_real": 1,
+      "sujetos_synthetic": 6,
+      "imagenes": 122,
+      "fatigue_pos": 19,
+      "no_fatigue_neg": 103,
+      "fatigue_pos_real": 1
+    }
+  ],
+  "validacion": {
+    "sin_solape_sujetos": true,
+    "solapes": {}
+  }
+}

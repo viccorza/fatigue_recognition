@@ -1,0 +1,76 @@
+# ============================================================
+# Datasets y datos crudos (binarios grandes — NO versionar)
+# ============================================================
+# dataset completo (732M)
+CAS_merged/
+# subset de fatiga, ya incluido en CAS_merged (145M)
+fatigue/
+# cualquier dataset crudo adicional
+data/raw/
+# tensores 224x224 generados por preprocess.py (regenerables)
+data/processed/
+
+# data/splits/*.csv y reports/* SÍ se versionan (ver excepciones abajo):
+# documentan y reproducen el gate de validación de cada fase.
+
+# ============================================================
+# Pesos de modelos y checkpoints (binarios grandes)
+# ============================================================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.h5
+*.tflite
+*.pkl
+*.pickle
+models/checkpoints/
+models/weights/
+pretrained/
+
+# ============================================================
+# Logs y tracking de experimentos
+# ============================================================
+*.log
+runs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+outputs/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# Entorno / secretos
+# ============================================================
+.env
+.env.*
+*.local
+
+# ============================================================
+# Sistema operativo / editores
+# ============================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
